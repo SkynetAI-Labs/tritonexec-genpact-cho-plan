@@ -1,4 +1,4 @@
-# TritonExec case study: Genpact CHO, Europe Sales GTM. Used by app.py (Streamlit) and build_preview.py.
+# TritonExec case study: Genpact CHO, C-suite and board-level search, Europe and US. Used by app.py (Streamlit) and build_preview.py.
 INK, CORAL, LILAC, MINT, PALE = "#000000", "#C9A646", "#8C6D1F", "#E6C766", "#141414"
 COLS = ["ink", "coral", "lilac", "mint"]
 HEX = {"ink": INK, "coral": CORAL, "lilac": LILAC, "mint": MINT}
@@ -269,42 +269,42 @@ def stats(items):
 BANNER = (
     '<div class="banner">' + ORBS +
     '<span class="tag">Prepared for TritonExec · Genpact Critical Hire Outsourcing</span><br>'
-    '<span class="tag ctag">RPO client: Genpact (NYSE: G) · Europe Sales GTM</span>'
+    '<span class="tag ctag">RPO client: Genpact (NYSE: G) · C-suite &amp; Board · Europe and US</span>'
     ''
     '<div class="btitle">Critical <span class="pl">GTM leadership</span> search for <span class="co">agentic AI</span>, <span class="pl">Genpact</span></div>'
-    '<div class="bsub">How I would deliver Europe Sales GTM leadership hires for Genpact inside TritonExec\'s CHO: human judgement at the centre, AI agents accelerating research, mapping and engagement</div>'
+    '<div class="bsub">How I would deliver Genpact\'s C-suite and board-level commercial appointments across Europe and the US, embedded through TritonExec\'s CHO: human judgement at the centre, AI agents accelerating research, mapping and engagement</div>'
     '<div class="by"><b>Adam Baig</b> · Executive Search &amp; Critical Hire Delivery · London · '
     '<a href="https://www.linkedin.com/in/adambaiguk">LinkedIn</a> · <a href="https://peachbox-demo.streamlit.app">PeachBox. demo</a></div>'
     '</div><div class="stripe"></div>')
 
 KPIS = '<div class="kpis">' + "".join(
     f'<div class="kpi"><div class="v">{v}</div><div class="l">{l}</div></div>' for v, l in [
-        ("15+ yrs", "Headhunting senior sales and GTM leaders"), ("CRO · CCO · VP", "Senior levels placed by direct approach"),
-        ("90–95%", "Offer-accept, by targeting step-up leaders"), ("1 human", "Owns every candidate decision")]) + "</div>"
+        ("15+ yrs", "Executive search and headhunting by direct approach"), ("C-suite", "CRO, CCO and board-level commercial leadership"),
+        ("Europe · US", "Search coverage for Genpact"), ("1 human", "Owns every candidate decision")]) + "</div>"
 
 S = []
 
-S.append(("Executive summary", p("This proposal sets out how I would deliver Genpact's European commercial leadership appointments inside TritonExec's CHO: who to hire, where they sit today, how to secure them, and how success is measured.")
+S.append(("Executive summary", p("This proposal sets out how I would deliver Genpact's C-suite and board-level commercial appointments across Europe and the US, embedded with Genpact through TritonExec's CHO: who to hire, where they sit today, how to secure them on seven-figure packages, and how success is measured.")
  + cards([
-    ("The opportunity", "Genpact is repositioning as an agentic operations business. Its fastest-growing line is guided to grow at least 25% in 2026, and Europe needs commercial leaders who can sell AI-led outcomes."),
-    ("The challenge", "Every major services firm, consultancy and AI platform is competing for the same small pool of proven leaders, and 72% of employers already report difficulty hiring."),
-    ("The proposal", "A dedicated, research-led search programme across six talent tiers and five European markets. AI agents accelerate research and engagement; a search partner owns every decision."),
+    ("The opportunity", "Genpact is repositioning as the Agentic Operations company. Its fastest-growing line is guided to grow at least 25% in 2026, and it needs C-suite commercial leaders who can sell AI-led outcomes to the boards of the world's largest enterprises."),
+    ("The challenge", "The leaders who can do this are few, well paid and rarely on the market. Every major services firm, consultancy and AI platform wants the same people, and moving them means buy-outs, long notice and counter-offers."),
+    ("The proposal", "A dedicated, research-led C-suite search capability inside Genpact: three search tracks, a mapped market across Europe and the US, board-standard assessment and a managed close. AI agents accelerate research; a search partner owns every decision."),
  ])
  + stats([
-    ("2–3 wks", "First calibrated shortlist", "From intake"),
-    ("90%+", "Offer-accept target", "By targeting step-up leaders"),
-    ("6 tiers", "Talent pools mapped", "Competitors to RegTech"),
-    ("5 markets", "European coverage", "UK &amp; Ireland, DACH, France, NL, Southern Europe"),
+    ("2–3 wks", "Calibrated longlist", "From intake"),
+    ("6–8 wks", "Assessed shortlist", "With written evaluations"),
+    ("3 tracks", "Search approach", "Incumbent, step-up and adjacent-sector"),
+    ("Europe · US", "Search coverage", "Mapped by market and hub"),
  ])))
 
 S.append(("The brief", p(
-    "<b>The scenario.</b> From public information, TritonExec\'s largest Executive RPO / CHO partnership is with Genpact, now renewed and expanding. "
-    "I would own delivery of senior Sales GTM hires for Europe: leaders who can sell Genpact\'s agentic, outcome-based transformation to enterprise buyers. "
-    "This plan uses only public information. No client data or real candidates are used.")
+    "<b>The mandate.</b> TritonExec's Critical Hire Outsourcing partnership with Genpact has been renewed and is expanding. "
+    "I would be assigned to Genpact, working with a Genpact email and as part of its executive hiring team, delivering C-suite and board-level commercial appointments across Europe and the US. "
+    "This proposal uses public information only. No client data or real candidates are used.")
  + cards([
-    ("What the client needs", ul(["SVP, MD and VP-level commercial leaders who can sell agentic AI outcomes, not headcount", "Appointments across Europe's priority markets", "Pace, without compromising a very high bar"])),
-    ("What CHO adds", ul(["A dedicated search partner embedded in the client's hiring agenda", "Executive search rigour at RPO pace and cost", "Market intelligence that shapes the hiring plan and the offer"])),
-    ("How I'd be measured", ul(["Time to shortlist and time to appointment", "Hiring manager acceptance of shortlisted candidates", "Offer-accept and first-year performance of appointees"])),
+    ("What Genpact needs", ul(["C-suite commercial leaders who can sell agentic AI outcomes at board level", "Appointments across Europe and the US, often on seven-figure packages", "Confidential, high-quality searches delivered at pace"])),
+    ("What the CHO model adds", ul(["A dedicated search partner embedded inside Genpact", "Executive search rigour at RPO pace and cost", "Market intelligence that shapes each role, slate and offer"])),
+    ("How I'd be measured", ul(["Time to longlist, shortlist and appointment", "Quality of slate and hiring manager confidence", "Offer-accept, retention and first-year performance of appointees"])),
  ])))
 
 S.append(("Who Genpact is", p("Genpact began in 1997 as GE Capital International Services, the operations engine inside General Electric. It became independent in 2005, listed on the New York Stock Exchange in 2007, and has grown into a $5bn business running critical operations for many of the world's largest enterprises. In 2026 it repositioned itself as <b>the Agentic Operations company</b>: AI agents carry out enterprise work, while human experts handle exceptions, train the models and keep everything within governance.")
@@ -333,7 +333,7 @@ S.append(("Who Genpact is", p("Genpact began in 1997 as GE Capital International
  ])
  + note("What this means for hiring: Genpact is now selling AI-led outcomes, not headcount. Its European sales leaders must win C-suite transformation deals on outcome-based terms, and every major services firm is competing for those same people.")))
 
-S.append(("Market and demand: GTM leadership in the agentic AI era", p("Agentic AI is expanding the technology services market and rewriting how it is sold. Demand for leaders who can sell it is rising far faster than supply.")
+S.append(("Market and demand: C-suite leadership in the agentic AI era", p("Agentic AI is expanding the technology services market and rewriting how it is sold. Demand for leaders who can sell it is rising far faster than supply.")
  + stats([
     ("92%", "of executives say agentic AI will fundamentally change business operations", "Genpact and HFS Research, Apr 2026"),
     ("82%", "of European companies expect agentic AI to fundamentally change how they operate", "Genpact, Apr 2026"),
@@ -353,82 +353,108 @@ S.append(("Market and demand: GTM leadership in the agentic AI era", p("Agentic 
     ["Long renewals of existing scope", "New-logo transformation deals with C-suite buyers"],
     ["\"AI experience\" was a nice extra", "AI fluency is now a screen for senior sellers"],
     ["Sales leader sells alone", "Leader orchestrates pursuit teams, partners and solution experts"],
- ]) + note("The hiring implication: we need commercial leaders who can credibly explain what AI agents will change in a client's operations, and who can build deals around it.")))
+ ]) + note("The hiring implication: Genpact needs C-suite commercial leaders who can credibly explain what AI agents will change in a client's operations, and who can build deals around it.")))
 
-S.append(("Roles in scope: Europe Sales GTM", table(["Role", "What they do", "Signals that matter"], [
-    ["SVP / Managing Director, Europe", "Owns the European P&amp;L, bookings and the commercial leadership team", "Has run a multi-country services business; board-level client relationships"],
-    ["Country Head (UK &amp; Ireland, DACH, France)", "Leads the market, its top clients and the local sales team", "Built a country business; local-language C-suite network"],
-    ["VP Sales, Europe", "Owns regional bookings and the sales leadership team", "Scaled a services or tech sales org; large transformation deals"],
-    ["Client Partner / Global Client Partner", "Grows a portfolio of strategic accounts", "Multi-year relationships with C-suite; account growth record"],
-    ["Industry Sales Leader (Banking &amp; Insurance, CPG &amp; Retail, Life Sciences, Hi-Tech, Manufacturing)", "Wins new logos in one vertical", "Domain credibility; references from industry buyers"],
-    ["AI &amp; Data Solution Sales Leader", "Sells agentic AI, data and automation offerings", "Has sold AI/data outcomes, not just licences"],
-    ["Alliance / Partner Sales Leader", "Co-sells with hyperscalers and AI platforms", "Joint pipeline with Microsoft, AWS, Google, Databricks, Salesforce"],
-    ["Deal / Pursuit Leader", "Shapes and closes complex deals", "Large-deal architecture; outcome-based pricing"],
+S.append(("Roles in scope: C-suite and board, Europe and US", table(["Role", "Remit", "What great looks like"], [
+    ["Chief Revenue Officer / Chief Commercial Officer", "Global or regional revenue, sales and client leadership", "Has led a multi-billion services or technology revenue line; trusted by boards and investors"],
+    ["Chief Growth Officer", "New markets, new offers and inorganic growth", "Has built a new business line or market from the ground up"],
+    ["CEO / President, Europe", "Full regional P&amp;L across Europe", "Has run a multi-country services business with board accountability"],
+    ["CEO / President, Americas or US", "Full P&amp;L for Genpact's largest market", "Has led a large US services business through transformation"],
+    ["Global Industry Leader (Banking &amp; Insurance, CPG &amp; Retail, Life Sciences, Hi-Tech, Manufacturing)", "Global vertical strategy, revenue and client relationships", "Deep industry credibility; CXO relationships across the vertical"],
+    ["Chief Client Officer / Head of Strategic Accounts", "Growth of Genpact's largest global clients", "Has grown $100m+ client relationships over many years"],
+    ["Global Head of Alliances and Partnerships", "Hyperscaler and AI platform co-sell", "Joint go-to-market with Microsoft, AWS, Google Cloud, Salesforce and others"],
+    ["SVP and Regional Managing Director layer", "The leadership bench beneath the C-suite", "Succession-ready leaders with growing remits"],
+    ["Board and non-executive appointments (as required)", "Governance and strategic oversight", "Board experience in technology, services or financial services"],
+ ]) + note("Every role is agreed at intake with the hiring executive: remit, reporting line, location, package range and which search tracks apply.")))
+
+S.append(("Three search tracks", p("At this level there is no single right profile. Each search runs one or more tracks, agreed at intake according to risk appetite, budget and urgency, so Genpact sees a calibrated mix rather than one type of candidate.")
+ + table(["Track", "Who they are", "Strengths", "Watch-outs"], [
+    ["1. Proven incumbent", "Already in the role, at a peer or larger organisation", "Lowest risk and fastest impact; easiest to support at board level", "Highest cost, share buy-outs, long notice and the strongest counter-offers"],
+    ["2. Step-up leader", "The proven number two, ready for the top job", "Highly motivated, strong acceptance, often outperform; better value", "Needs deeper assessment, referencing and onboarding support"],
+    ["3. Adjacent-sector leader", "A senior leader from a hyperscaler, consultancy or AI platform", "Brings the agentic AI credibility Genpact is selling", "Must prove they can run a services P&amp;L and delivery-led client relationships"],
+ ])
+ + note("TritonExec's own research shows the shift: in 2022, 72% of executive hires for IT services and consultancy firms came from competitors, falling to less than half more recently. Searching beyond direct competitors is now normal at this level.")))
+
+S.append(("C-suite leadership profile and assessment", p("A board-standard assessment, agreed with the hiring executive at intake and applied consistently to every candidate.")
+ + table(["Dimension", "What great looks like", "How it is tested"], [
+    ["Scale of leadership", "Has led revenue, P&amp;L and teams at the size Genpact needs", "Structured career interview; verified numbers"],
+    ["Commercial impact", "Repeatedly won and grown large, multi-year transformation relationships", "Deal and account walk-throughs: size, buyer, competition, outcome"],
+    ["Agentic AI credibility", "Explains AI-led outcomes in a board's language and has sold them", "Live discussion of an AI-led outcome they delivered"],
+    ["Board and investor presence", "Trusted by CEOs, boards and investors", "CEO and board-level interviews; referee evidence"],
+    ["Leadership and culture", "Builds and keeps strong leadership teams", "Who they hired, developed and promoted, and where those people are now"],
+    ["Integrity and judgement", "Sound decisions under pressure; clean record", "In-depth 360° referencing, background, regulatory and media checks"],
+ ])
+ + cards([
+    ("In-depth referencing", "On-list and off-list 360° references from former bosses, peers, team members and clients."),
+    ("Leadership assessment", "Psychometric and leadership assessment where Genpact's process requires it."),
+    ("Due diligence", "Background, qualifications, regulatory, conflict-of-interest and media checks before offer."),
  ])))
 
-S.append(("Leadership profile and assessment criteria", p("Agreed with hiring managers at intake, then calibrated on five real profiles in week one.")
- + table(["Dimension", "What great looks like", "How I test it"], [
-    ["Commercial track record", "Consistently over quota on large, multi-year deals", "Deal walk-through: size, buyer, competition, why they won"],
-    ["AI credibility", "Can explain agentic AI in a buyer's language and has sold it", "Ask for a live example of an AI-led outcome they sold"],
-    ["Executive presence", "Trusted by CXOs; leads, not just presents", "References from clients and former bosses"],
-    ["Team building", "Hires and develops strong sellers", "Who did they hire, and where are they now?"],
-    ["Ownership", "Builds pipeline from scratch in a new market", "New-logo stories, not inherited accounts"],
- ]) + note("I target leaders ready to step up, not only people already in the exact role. They say yes more often and tend to outperform.")))
-
-S.append(("Europe target-company and market plan", p("Where Genpact's future European sales leaders sit today, which firms I would target, in which countries, and how I would approach each group. Indicative, and validated with live market data and TritonExec's off-limits list before any approach.")
+S.append(("Target-company and market plan: Europe and US", p("Where Genpact's future C-suite commercial leaders sit today, which firms I would target, in which markets, and how I would approach each group. Indicative, and validated with live market data and TritonExec's off-limits list before any approach.")
  + table(["Tier", "Target companies", "Titles to approach", "Approach and watch-outs"], [
-    ["1. Direct competitors", "Accenture Operations, Cognizant, EXL, Capgemini (incl. WNS), TCS, Infosys, Wipro, HCLTech, IBM Consulting, NTT DATA, Concentrix, Sutherland, Teleperformance, Firstsource, TaskUs, Conduent, Foundever, TTEC, DXC Technology, CGI, LTIMindtree, Tech Mahindra, Mphasis, Hexaware, Coforge, Sopra Steria, Eviden (Atos)", "Client Partner, MD Financial Services, VP / Head of Sales for a country or region, Global Account Director", "Most relevant, hardest to move. Discreet direct approach and referrals. Expect counter-offers and long notice; qualify early"],
-    ["2. Consulting and transformation", "Deloitte, EY, KPMG, PwC; McKinsey (QuantumBlack), BCG X, Bain; Publicis Sapient, Capco", "Director or Associate Partner in AI, data and operations transformation", "Strong C-suite access and outcome selling. Target Director level, below the partner pay jump; sell the growth story"],
-    ["3. AI and data platforms", "Microsoft, AWS, Google Cloud, Databricks, Snowflake, UiPath, ServiceNow, Salesforce, SAP, Oracle, Celonis, Automation Anywhere, Pega, Appian; enterprise AI model firms such as Mistral AI and Cohere", "Industry Director FSI, Head of Partner or Alliance Sales, Enterprise Sales Director", "Deep AI credibility. Many want a services role with bigger deals. Compare base and OTE carefully"],
-    ["4. AI-native and digital engineering", "Thoughtworks, EPAM, Endava, Globant, GFT Technologies, Reply, Kainos, Valtech, Faculty", "Head of Sales, Client Partner, Director of AI and Data", "Hands-on agentic delivery and entrepreneurial leaders. Strong cultural fit for a growth mandate"],
-    ["5. Financial crime and RegTech", "Quantexa, NICE Actimize, ComplyAdvantage, SymphonyAI, Featurespace (Visa)", "Sales Director Banking, Head of EMEA Sales, Strategic Account Director", "Deep financial crime domain, where Europe is moving fastest. Ideal for Genpact's FCC and Banking Analyst Suite push"],
-    ["6. Step-up leaders", "Strong number twos and country heads across tiers 1–5", "Deputy MD, Head of a key account cluster, Sales Director", "Ready for a bigger remit. Higher acceptance and strong first-year performance"],
+    ["1. Direct competitors", "Accenture Operations, Cognizant, EXL, Capgemini (incl. WNS), TCS, Infosys, Wipro, HCLTech, IBM Consulting, NTT DATA, Concentrix, Sutherland, Teleperformance, Firstsource, TaskUs, Conduent, Foundever, TTEC, DXC Technology, CGI, LTIMindtree, Tech Mahindra, Mphasis, Hexaware, Coforge, Sopra Steria, Eviden (Atos)", "CRO, CCO, President or CEO of a region or industry, Global Industry Head, Chief Client Officer", "Most relevant and hardest to move. Discreet, personal approach. Expect share buy-outs, long notice and strong counter-offers"],
+    ["2. Consulting and transformation", "Deloitte, EY, KPMG, PwC; McKinsey (QuantumBlack), BCG X, Bain; Publicis Sapient, Capco", "Senior Partner, Managing Partner, Global Industry or AI Practice Leader", "Board-level client access and outcome selling. Partner economics make the case for growth, scope and equity, not base pay"],
+    ["3. AI and data platforms", "Microsoft, AWS, Google Cloud, Databricks, Snowflake, UiPath, ServiceNow, Salesforce, SAP, Oracle, Celonis, Automation Anywhere, Pega, Appian; enterprise AI firms such as Mistral AI and Cohere", "Corporate VP, General Manager, Regional or Industry President, Chief Revenue Officer", "Deep AI credibility. Test appetite for a services P&amp;L; equity buy-outs are often large"],
+    ["4. AI-native and digital engineering", "Thoughtworks, EPAM, Endava, Globant, GFT Technologies, Reply, Kainos, Valtech, Faculty", "CEO, President, CRO, Chief Growth Officer", "Entrepreneurial leaders with hands-on agentic delivery. Strong fit for growth mandates"],
+    ["5. Financial crime and RegTech", "Quantexa, NICE Actimize, ComplyAdvantage, SymphonyAI, Featurespace (Visa)", "CEO, CRO, Chief Commercial Officer, President of a region", "Deep financial crime domain where Genpact is investing; often PE or VC-backed, so equity is central"],
+    ["6. Step-up leaders", "Proven number twos across tiers 1 to 5", "SVP, Deputy CEO, Regional Managing Director", "Ready for the top job. High acceptance; needs stronger assessment and onboarding"],
  ])
- + charts(chart("Target firms mapped by tier", hbar([("Direct competitors", 27), ("Consulting and transformation", 9, True), ("AI and data platforms", 16), ("AI-native and digital engineering", 9, True), ("Financial crime and RegTech", 5)], label_w=230), "TritonExec CHO target map in this proposal; validated with live data before any approach"), cols=1)
+ + charts(chart("Target firms mapped by tier", hbar([("Direct competitors", 27), ("Consulting and transformation", 9, True), ("AI and data platforms", 16), ("AI-native and digital engineering", 9, True), ("Financial crime and RegTech", 5)], label_w=230), "Target map in this proposal; validated with live data before any approach"), cols=1)
  + table(["Market", "Hubs", "Firms to prioritise", "Buyers they should know"], [
-    ["UK & Ireland · phase 1", "London, Dublin", "Accenture, Cognizant, EXL, Capgemini, TCS, Infosys, IBM, NTT DATA, Kainos, Endava, Big Four; hyperscaler FSI teams in London and Dublin", "HSBC, Barclays, Lloyds, NatWest, Aviva, Legal &amp; General"],
-    ["DACH · phase 1", "Frankfurt, Munich, Zurich", "Accenture, Capgemini, IBM, NTT DATA, TCS, HCLTech, GFT Technologies, Big Four", "Deutsche Bank, Commerzbank, Allianz, Munich Re, UBS, Zurich, Swiss Re, Siemens, BMW"],
+    ["United States · phase 1", "New York, Boston, Chicago, Dallas, San Francisco Bay Area", "Accenture, Cognizant, EXL, IBM, Concentrix, TaskUs, Conduent; hyperscaler and platform leadership teams", "JPMorgan Chase, Citi, Bank of America, Wells Fargo, MetLife, Prudential, AIG, UnitedHealth"],
+    ["UK &amp; Ireland · phase 1", "London, Dublin", "Accenture, Cognizant, EXL, Capgemini, TCS, Infosys, IBM, NTT DATA, Big Four; hyperscaler leadership in London and Dublin", "HSBC, Barclays, Lloyds, NatWest, Aviva, Legal &amp; General"],
+    ["DACH · phase 1", "Frankfurt, Munich, Zurich", "Accenture, Capgemini, IBM, NTT DATA, TCS, HCLTech, GFT Technologies, Big Four", "Deutsche Bank, Commerzbank, Allianz, Munich Re, UBS, Zurich, Swiss Re, Siemens"],
     ["France · phase 2", "Paris", "Capgemini, Sopra Steria, Eviden (Atos), Accenture, Teleperformance, Big Four", "BNP Paribas, Société Générale, AXA, Crédit Agricole"],
     ["Netherlands · phase 2", "Amsterdam", "Accenture, Cognizant, TCS, Infosys, Capgemini, Sopra Steria", "ING, ABN AMRO, Rabobank, Philips"],
     ["Southern Europe · phase 3", "Madrid, Milan", "NTT DATA, Accenture, Reply, Capgemini", "Santander, BBVA, Intesa Sanpaolo, UniCredit, Generali"],
  ])
  + cards([
-    ("Why UK and DACH first", "The largest concentrations of banking, insurance and industrial buyers, and Genpact's Europe financial services push is led from the UK."),
-    ("Off-limits first", "Every target firm is checked against TritonExec's client list before any approach, so the search never damages another relationship."),
-    ("Language and market", "German and French-speaking leaders are mapped separately for DACH and France, where client relationships are won in the local language."),
+    ("Why the US, UK and DACH first", "Genpact's largest market is the US, and the UK and DACH hold the biggest concentrations of banking, insurance and industrial buyers in Europe."),
+    ("Off-limits first", "Every target firm is checked against TritonExec's client list and Genpact's own conflicts before any approach."),
+    ("Language and market", "German and French-speaking leaders are mapped separately for DACH and France, where boardroom relationships are won in the local language."),
  ])))
 
-S.append(("Search strategy", p("Starting points, refined after calibration.")
- + code("LinkedIn Recruiter · AI-era services sales leader, Europe",
-   '("VP Sales" OR "Head of Sales" OR "Client Partner" OR "Sales Director" OR "Managing Director")\nAND ("generative AI" OR "agentic" OR "AI transformation" OR "intelligent automation" OR "data and AI")\nAND ("IT services" OR "digital transformation" OR "business process" OR consulting)\nAND (London OR Frankfurt OR Munich OR Paris OR Amsterdam OR Zurich)\nNOT (recruiter OR "talent acquisition")')
- + code("Google X-ray · partner and alliance sellers",
-   'site:linkedin.com/in ("alliance" OR "partner sales" OR "co-sell") (Microsoft OR AWS OR Google Cloud OR Databricks OR Salesforce)\n("AI" OR "data") ("Director" OR "VP" OR "Head") Europe -jobs -recruiter')
+S.append(("Search strategy", p("Starting points, refined after calibration with the hiring executive.")
+ + code("LinkedIn Recruiter · C-suite commercial leaders",
+   '("Chief Revenue Officer" OR "Chief Commercial Officer" OR "Chief Growth Officer" OR President OR CEO OR "Global Head")\nAND ("agentic" OR "generative AI" OR "AI transformation" OR "intelligent automation" OR "data and AI")\nAND ("IT services" OR "business process" OR "digital transformation" OR consulting)\nAND (Europe OR EMEA OR "United States" OR Americas)\nNOT (recruiter OR "talent acquisition")')
+ + code("Google X-ray · senior platform and alliance leaders",
+   'site:linkedin.com/in ("General Manager" OR "Corporate Vice President" OR "Regional President") (Microsoft OR AWS OR "Google Cloud" OR Databricks OR Salesforce OR ServiceNow) ("financial services" OR industry) -jobs -recruiter')
  + cards([
-    ("Market signals", "Leadership changes, reorganisations, acquisitions and big deal wins that make people open to a conversation."),
-    ("Industry platforms", "Speakers, panellists and award winners on AI in services at Europe's leading industry events and analyst forums."),
-    ("Trusted referrals", "Every leader engaged is asked to recommend the strongest commercial leaders they have worked alongside, building a private network for the client."),
+    ("Market signals", "Leadership changes, mergers, activist or PE activity, missed targets and reorganisations that open C-suite leaders to a conversation."),
+    ("Boards, investors and networks", "Board members, PE operating partners and former CEOs who know who is ready, and who is not."),
+    ("Trusted referrals", "Every leader engaged is asked who they rate most highly, building a private map of the market for Genpact."),
  ])))
 
-S.append(("Approaching senior and board-level candidates", p("Leaders at this level are rarely on the market and never respond to adverts. Every approach is researched, discreet and made personally, so the first contact protects the client's brand and the candidate's position.")
- + table(["Stage", "What happens", "What the hiring manager gets"], [
-    ["Market map", "Every relevant leader across the six tiers identified and prioritised", "A clear view of who exists, who is movable and at what cost"],
-    ["Discreet approach", "Personal, researched approach; client named only once confidentiality is agreed", "Brand protected; no noise in the market"],
-    ["Exploratory conversation", "Motivation, career goals, total compensation, notice and counter-offer risk qualified", "Only genuinely interested, realistic candidates progress"],
-    ["Shortlist and assessment", "Structured interview against the agreed scorecard; references taken early", "A written assessment for every candidate, not a stack of CVs"],
-    ["Offer and close", "Package benchmarked, counter-offer pre-empted, resignation and notice managed", "Offers that land, and appointees who start"],
- ])
- + ul(["Client named only once the candidate has engaged and confidentiality is agreed",
-       "Motivation, total compensation, notice, garden leave and counter-offer risk qualified at the first conversation",
-       "Long-cycle candidates managed with regular, honest updates through every stage",
-       "Every shortlist presented with a written assessment, not a stack of CVs"])))
+S.append(("Approaching C-suite and board-level candidates", p("Leaders at this level are rarely on the market and never respond to adverts. Every approach is researched, discreet and personal, protecting Genpact's brand and the candidate's position.")
+ + table(["Stage", "What happens", "What the hiring executive gets"], [
+    ["Market map", "Every relevant leader across the six tiers and three tracks identified and prioritised", "A clear view of who exists, who is movable and at what cost"],
+    ["Discreet approach", "Personal, researched approach under a code name; Genpact named only once confidentiality is agreed", "Brand protected; no noise in the market"],
+    ["Exploratory conversation", "Motivation, career goals, total compensation, equity, notice, non-competes and counter-offer risk qualified", "Only genuinely interested, realistic candidates progress"],
+    ["Shortlist and assessment", "Board-standard assessment against the agreed profile; referencing started early", "A written evaluation of every candidate, not a stack of CVs"],
+    ["Offer and close", "Package and buy-out modelled, counter-offer pre-empted, resignation and notice managed", "Offers that land, and appointees who start"],
+ ])))
 
-S.append(("Stakeholder and hiring manager partnership", p("Senior hiring managers expect a search partner who brings evidence and holds the line on quality. I lead with market data, clear options and pace.")
+S.append(("Compensation and offer strategy", p("At seven-figure level, the offer is won or lost in the detail. I model the full package early with Genpact's reward team, so there are no surprises at offer stage.")
+ + table(["Element", "What I manage"], [
+    ["Base and annual bonus", "Benchmarked against the candidate's current package and the market in each country"],
+    ["Long-term incentives", "Restricted and performance shares; vesting and performance conditions explained clearly"],
+    ["Buy-outs", "Unvested shares and deferred bonuses the candidate would forfeit, valued and agreed early"],
+    ["Notice, garden leave and non-competes", "3 to 12 months in Europe; US non-compete rules vary by state; start dates planned around them"],
+    ["Relocation and mobility", "Transatlantic moves, tax and family considerations handled with Genpact's mobility team"],
+    ["Counter-offers", "Discussed from the first conversation and revisited at every stage"],
+ ]) + note("The aim is a fair, competitive offer that the candidate accepts and that Genpact's board is comfortable with.")))
+
+S.append(("Search timeline", flow(["Weeks 0–1 · Intake and profile", "Weeks 2–3 · Calibrated longlist", "Weeks 6–8 · Assessed shortlist", "Weeks 8–12 · CEO and board interviews", "Offer, notice and onboarding"])
+ + p("A typical C-suite search runs three to six months from intake to start date, depending on notice periods. I keep candidates and Genpact informed at every stage, and support onboarding through the first 100 days.")))
+
+S.append(("Working inside Genpact", p("Through the CHO I would be part of Genpact's executive hiring team, with a Genpact email and direct access to hiring executives, while drawing on TritonExec's research, network and search methods.")
  + table(["Situation", "How I handle it"], [
-    ["Brief is too narrow", "Show the market map, then agree which must-haves to relax"],
-    ["\"Only from competitor X\"", "Share who's movable and why; widen to tiers 2–6"],
-    ["Slow feedback", "Agree 48-hour feedback up front; book debriefs with interviews"],
-    ["Changing goalposts", "Re-run the scorecard together and confirm in writing"],
- ]) + note("I've done this before: on the Ichthys LNG project I used talent mapping to prove scarcity and widen a hyper-niche brief, and the critical roles were filled on time.")))
+    ["Brief is too narrow", "Show the market map and the three tracks, then agree which must-haves to relax"],
+    ["\"Only from competitor X\"", "Share who is movable and why; widen to adjacent sectors with evidence"],
+    ["Slow feedback from busy executives", "Agree feedback times at intake; book debriefs alongside interviews"],
+    ["Changing goalposts", "Re-run the profile together and confirm in writing"],
+    ["Several stakeholders", "One agreed decision-maker per search, with HR, reward and the business aligned from day one"],
+ ]) + note("I have done this before: on the Ichthys LNG project I used talent mapping to prove scarcity and reset a hyper-niche brief, and the critical roles were filled on time.")))
 
 S.append(("Agentic AI in the CHO delivery model", p("I practise what the client sells: AI agents handle the repetitive work, and people make every judgement call.")
  + table(["Stage", "AI agent does", "Search partner decides"], [
@@ -449,20 +475,21 @@ S.append(("PeachBox.: applied AI in search delivery", '<div class="pb">' + p("<b
        "Six-stage pipeline with conversion by stage and channel",
        "UK GDPR consent records and an audit log"])
  + p('Watch the demo: <a href="https://peachbox-demo.streamlit.app">peachbox-demo.streamlit.app</a>') + "</div>"
- + note("Inside the CHO I would use only TritonExec's and the client's approved tools and data. PeachBox. shows how I think about agentic AI in recruitment.")))
+ + note("Inside the CHO I would use only Genpact's and TritonExec's approved tools and data. PeachBox. shows how I think about agentic AI in recruitment.")))
 
 S.append(("Governance, cadence and KPIs", table(["Cadence", "What happens"], [
-    ["Weekly", "Pipeline review with each hiring manager; risks and next steps"],
-    ["Fortnightly", "Market insight note: talent moves, pay trends, competitor hiring"],
-    ["Monthly", "Programme report to TritonExec and client TA leadership"],
-    ["Quarterly", "Workforce planning input for the next wave of roles"],
+    ["Weekly", "Search progress review with each hiring executive; risks and next steps"],
+    ["Fortnightly", "Market insight note: leadership moves, pay trends and competitor hiring across Europe and the US"],
+    ["Monthly", "Programme report to Genpact's executive talent leadership and TritonExec"],
+    ["Quarterly", "Succession and leadership planning input for the next wave of appointments"],
  ])
  + table(["KPI", "Target to agree"], [
-    ["Time to first shortlist", "Within 2–3 weeks of intake"],
-    ["Shortlist yes-rate", "At least 3 in 5 candidates progressed"],
+    ["Time to calibrated longlist", "Within 2–3 weeks of intake"],
+    ["Time to assessed shortlist", "Within 6–8 weeks"],
+    ["Shortlist quality", "At least 3 candidates the hiring executive wants to meet"],
     ["Offer-accept", "90%+"],
-    ["Diversity of shortlists", "In line with or above the talent pool"],
-    ["Hiring manager satisfaction", "Measured after every hire"],
+    ["Diversity of slates", "In line with or above the available talent pool"],
+    ["Retention and performance", "Appointees in role and performing at 12 months"],
  ])))
 
 S.append(("Business development capability", p("The mandate is delivery-led, and excellent delivery is the strongest route to growing the account.")
@@ -471,18 +498,18 @@ S.append(("Business development capability", p("The mandate is delivery-led, and
        "Feed qualified referrals and leads to TritonExec partners"])))
 
 S.append(("First 90-day plan", table(["When", "What I deliver"], [
-    ["Days 1–30", "Learn the client, the CHO process and the hiring bar; intake for each Europe role; first calibration slates"],
-    ["Days 31–60", "Full Europe talent map and hub view; outreach live; first shortlists; weekly reviews running"],
-    ["Days 61–90", "First offers; AI-assisted workflow measured; insight note shared with TritonExec leadership"],
+    ["Days 1–30", "Onboard inside Genpact; learn the leadership agenda, reward framework and hiring process; intake for each live C-suite search; first market maps"],
+    ["Days 31–60", "Calibrated longlists across Europe and the US; discreet approaches live; first assessed shortlists; weekly reviews running"],
+    ["Days 61–90", "CEO and board interviews; first offers modelled with reward; first market insight report shared with Genpact and TritonExec leadership"],
  ])))
 
 S.append(("Summary of fit", cards([
-    ("Senior GTM executive search", "15+ years appointing commercial leaders up to CRO, CCO and VP of Sales, entirely by direct approach."),
-    ("Pan-European reach", "Searches delivered across the UK &amp; Ireland, DACH, France, the Netherlands and Southern Europe."),
-    ("Built and led firms", "Co-founded a PE-backed recruitment business, pitched face to face to James Caan, and founded and grew another to 11 people."),
-    ("Trusted by demanding stakeholders", "Evidence-led partnership with VPs of Sales and Managing Directors, as on the Ichthys LNG project."),
-    ("Candidates who accept", "90–95% offer-accept by targeting proven leaders ready for a bigger remit."),
-    ("Agentic AI builder", "Built PeachBox. and H.E.L.I.O.S.; Google AI, Cloud and Cybersecurity certified."),
+    ("Executive search by direct approach", "15+ years headhunting senior commercial leaders, including CRO and CCO searches, entirely by direct approach."),
+    ("Europe and US reach", "Searches delivered across the UK &amp; Ireland, DACH, France, the Netherlands, Southern Europe and the US."),
+    ("Led businesses myself", "Founded one search firm and co-founded another, winning private equity backing by presenting to James Caan, so I understand what a CEO and board expect from a senior hire."),
+    ("Trusted by demanding stakeholders", "Evidence-led partner to VPs of Sales and Managing Directors, as on the Ichthys LNG project."),
+    ("Candidates who accept", "90–95% offer-accept by qualifying motivation, package and counter-offer risk from the first conversation."),
+    ("Agentic AI builder", "Built PeachBox. and H.E.L.I.O.S.; Google AI, Cloud and Cybersecurity certified, so I speak the language Genpact is selling."),
 ], "two")))
 
 def nav():
